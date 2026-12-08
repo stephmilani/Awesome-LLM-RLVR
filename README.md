@@ -4348,7 +4348,7 @@ RLVR is a rapidly evolving paradigm for aligning LLMs through **external reward 
     *Shicheng Fan, Haochang Hao, Dehai Min, Weihao Liu, Philip S. Yu, Lu Cheng.*    **arXiv**   
     [[Paper]](https://arxiv.org/abs/2605.29648) [[Code]](https://github.com/shichengf/CorVer)
 2. **Good Experience Maximization.**  <2026.05>  
-    *Anthony GX-Chen, Stephanie Milani, Jatin Prakash, Sumit Chopra, Rob Fergus, Rajesh Ranganath.*  **DEMO Workshop 2026**  
+    *Anthony GX-Chen, Stephanie Milani, Jatin Prakash, Sumit Chopra, Rob Fergus, Rajesh Ranganath.*  **ICML 2026 DEMO Workshop**  
     [[Paper]](https://openreview.net/forum?id=EV9wwDLFGj)
 
 <h4>2025</h4>
